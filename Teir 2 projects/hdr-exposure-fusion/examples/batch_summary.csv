@@ -1,0 +1,3 @@
+scene,frames,reference,max_shift_px,moved_percent,reference_clipped_percent,reference_dark_percent,fused_clipped_percent,fused_dark_percent,reference_well_exposed_percent,fused_well_exposed_percent,problem
+set1_window,3,window_2_1-60s.jpg,6,0.0,17.72,0.0,1.13,0.04,83.0,98.2,
+set2_moving_ball,5,ball_3_1-60s.jpg,8,4.41,17.72,0.0,0.07,0.0,83.0,99.7,

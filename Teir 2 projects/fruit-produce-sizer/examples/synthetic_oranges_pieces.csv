@@ -1,0 +1,10 @@
+piece,length_mm,width_mm,area_cm2,roundness,grade,color,est_weight_g,x_from_marker_mm,y_from_marker_mm
+1,75.3,72.7,43.6,0.90,Large,orange,187,125,105
+2,68.3,67.7,36.8,0.89,Medium,orange,147,195,105
+3,82.0,81.0,52.2,0.90,Extra large,orange,254,315,85
+4,63.7,62.7,31.4,0.89,Medium,orange,118,434,115
+5,78.3,76.7,47.3,0.89,Large,orange,217,105,255
+6,71.1,69.3,38.5,0.83,Medium,orange,161,177,254
+7,87.7,85.2,58.8,0.83,Extra large,orange,300,218,318
+8,59.7,58.7,27.6,0.90,Small,orange,97,395,265
+9,73.3,71.3,41.1,0.89,Large,orange,176,495,295

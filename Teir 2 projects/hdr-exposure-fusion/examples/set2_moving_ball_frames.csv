@@ -1,0 +1,7 @@
+file,exposure_s,shift_x,shift_y,mean,clipped_percent,dark_percent,well_exposed_percent,entropy,moved_percent,average_weight_percent,reference
+ball_1_1-1000s.jpg,0.001,6,-3,41.3,0.15,2.76,59.0,6.186,4.41,11.0,
+ball_2_1-250s.jpg,0.004,-4,5,76.5,8.89,0.03,92.1,6.804,4.41,16.8,
+ball_3_1-60s.jpg,0.0166667,0,0,124.9,17.72,0.0,83.0,6.903,0.0,32.3,yes
+ball_4_1-15s.jpg,0.0666667,-7,-2,189.0,31.22,0.0,64.3,6.522,4.41,35.3,
+ball_5_1-4s.jpg,0.25,3,-8,239.8,85.6,0.0,19.6,3.708,4.41,4.7,
+FUSED,,,,127.9,0.07,0.0,99.7,6.636,,,

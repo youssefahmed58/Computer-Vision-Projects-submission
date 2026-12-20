@@ -1,0 +1,3 @@
+file,pieces,mean_width_mm,min_width_mm,max_width_mm,est_total_weight_g,Small,Medium,Large,Extra large,problem
+synthetic_mixed.jpg,10,59.9,43.3,77.3,1205,5,2,3,0,
+synthetic_oranges.jpg,9,71.7,58.7,85.2,1657,1,3,3,2,
