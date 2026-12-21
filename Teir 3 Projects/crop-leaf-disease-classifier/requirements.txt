@@ -1,0 +1,9 @@
+tensorflow
+tensorflow-datasets
+keras
+scikit-learn
+pandas
+matplotlib
+opencv-python-headless
+pillow
+numpy
